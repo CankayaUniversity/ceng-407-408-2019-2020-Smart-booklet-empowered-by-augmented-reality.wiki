@@ -73,7 +73,7 @@ ARToolKit type pointers can be 16x16 or 32x32. This type of pointers should be i
 
 
 # Related Work
-* Article Title: Illustrative visualization of 3D planning models for augmented reality in liver surgery
+* **Article Title:** Illustrative visualization of 3D planning models for augmented reality in liver surgery
 
 link : https://link.springer.com/article/10.1007/s11548-009-0365-3
 
@@ -82,7 +82,7 @@ for surgical operations.But during the operation light is not enouhg then they t
 End of the using that techniques they can change the color of the objects thanks to do that they can focus of the area.	
 
 
-*  Article Title :Multimedia Augmented Reality Interface for E-learning (MARIE) Fotis Liarokapis, Panos Petridis, Paul F. Lister & Martin White 
+*  **Article Title** :Multimedia Augmented Reality Interface for E-learning (MARIE) Fotis Liarokapis, Panos Petridis, Paul F. Lister & Martin White 
 
 
 link:https://www.researchgate.net/profile/Fotis_Liarokapis/publication/216813923_Multimedia_Augmented_Reality_Interface_for_E-learning_MARIE/links/02e7e5167fbde0b5b0000000.pdf
@@ -91,7 +91,7 @@ In that project target groups are students .They create a qr code and they use t
 the qr code play a video or show some image about the class.Teacher can change the video or photos.
 
 
-*  Article Title: Web3D and augmented reality to support engineering education
+*  **Article Title**: Web3D and augmented reality to support engineering education
 Fotis Liarokapis, Nikolaos Mourkoussis, Martin White, Joe Darcy, Maria Sifniotis, Panos Petridis,
 Anirban Basu & Paul F. Lister
 
@@ -100,7 +100,7 @@ link:http://www.wiete.com.au/journals/WTE&TE/Pages/Vol.3,%20No.1%20(2004)/03_Lia
 The user, eg a student, accesses this system simply by typing a URL into a Web browser that addresses the index page of the presentation or launches the presentation from a desktop icon.In this case, the student will be accessing a Web3D presentation with 3D, but no AR view , which illustrates the Web browser embedded in ARIFLite. This is the mode of operation for the Internet.For local Web and AR use, eg in a university laboratory environment or a seminar room, the student would launch ARIFLite from an icon on the PC desktop. By using ARIFLite, the student can browse multimedia content as usual, but also extend the 3D models into the AR view. Switching to AR view causes the Web browser to be replaced with a video window in which the 3D model appears. The user can then interact with the 3D model and can compare it to real objects in a natural way.
 
 
-* Article Title: Enhancing the Tourism Experience through Mobile Augmented Reality: Challenges and Prospects
+* **Article Title**: Enhancing the Tourism Experience through Mobile Augmented Reality: Challenges and Prospects
 
 link:https://journals.sagepub.com/doi/full/10.5772/51644
 
@@ -108,7 +108,7 @@ Tuscany+, the first AR application, developed specifically for the Tuscany regio
 operates like a digital tourist guide. Drawing information from Internet sources, such as Wikipedia,  Google Places and the region's official portal, Tuscany+, it delivers tourist information in Italian and  English regarding accommodation, dining the city's nightlife and of course sightseeing. For the rime being it is available  only to iOS [12]. Basel is another city with its own AR tourist guide. Having started as part of the project “Augmented Reality  for Basel”, it is now accessible through the Layar AR browser discussed previously, as one of the browser's available layers.  Therefore, the application is available for iOS, Android OS, Symbian OS and BlackBerry OS. It is available in English, German,  French and Spanish, and the content is drawn from the city of Basel's dedicated database. The users can retrieve valuable  information for the city of Basel and its outskirts, and more specifically regarding its sites, museums, restaurants and hotels, while information for events and shopping centres are also available 
 
 
-*  Article Title: Augmented Reality in Surgery
+*  **Article Title**: Augmented Reality in Surgery
 link:https://jamanetwork.com/journals/jamasurgery/article-abstract/396410
 
 
