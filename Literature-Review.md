@@ -100,7 +100,7 @@ link:http://www.wiete.com.au/journals/WTE&TE/Pages/Vol.3,%20No.1%20(2004)/03_Lia
 The user, eg a student, accesses this system simply by typing a URL into a Web browser that addresses the index page of the presentation or launches the presentation from a desktop icon.In this case, the student will be accessing a Web3D presentation with 3D, but no AR view , which illustrates the Web browser embedded in ARIFLite. This is the mode of operation for the Internet.For local Web and AR use, eg in a university laboratory environment or a seminar room, the student would launch ARIFLite from an icon on the PC desktop. By using ARIFLite, the student can browse multimedia content as usual, but also extend the 3D models into the AR view. Switching to AR view causes the Web browser to be replaced with a video window in which the 3D model appears. The user can then interact with the 3D model and can compare it to real objects in a natural way.
 
 
-* * Article Title: Enhancing the Tourism Experience through Mobile Augmented Reality: Challenges and Prospects
+* Article Title: Enhancing the Tourism Experience through Mobile Augmented Reality: Challenges and Prospects
 
 link:https://journals.sagepub.com/doi/full/10.5772/51644
 
