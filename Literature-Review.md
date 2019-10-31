@@ -44,7 +44,7 @@ The uses of augmented reality are highly developed. It is actively used in many 
 It was seen that the students achieved much more success with the use of education.A lot of work was done in areas such as advertising, furniture. These studies were enough to make people love the purified reality.
 
 ## 2.3  Advantages of Augmented Reality
-	* It can be used in the concretization of abstract concepts.
+* It can be used in the concretization of abstract concepts.
 * 	It adds realism to the applications.
 * 	Augmented reality applications provide enriched materials.
 * 	It increases students' interest and motivation in the field of education. It also improves perception and facilitates easy learning.
