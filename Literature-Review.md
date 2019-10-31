@@ -26,9 +26,9 @@ QR code has a wide range of applications. Depending on the type of data recogniz
 
 It is an advanced technology that enables the overlay of virtual objects such as audio, photos, videos, graphics or GPS over real images using the device's object recognition feature.It is a kind of real-time and interactive experience. So it improves existing reality and helps to adapt it to the real world we live in.Certain devices are needed to take advantage of this technology. For example smart glasses, smart phone etc. When you look at that object or material through these smart devices, the previously integrated applications show digital or electronic content in the real world. Augmented Reality applications can actually be described as animated QR codes.
 When the historical development of augmented reality is examined, augmented reality was first achieved in part by a director of photography, Morton Heilig, in 1957. He invented Sensorama, which gives audiences visual, sound, vibration and odor. I didn't have a computer management but that is the first example I made.
---
+
 	
-	* In 1968, American computer scientist Ivan Sutherland and early Internet influence invented the head-mounted display as a kind of window into a virtual world.
+* In 1968, American computer scientist Ivan Sutherland and early Internet influence invented the head-mounted display as a kind of window into a virtual world.
 * 	In 1975, an American computer artist, Myron Krueger developed the “virtual reality” interface in the form of op Videoplace, bu which enabled users to manipulate virtual objects and interact with them in real time.
 * 	Steve Mann gave the world use of wearable computers in 1980.
 * 	Thomas P Caudell of Boeing used the term “augmented reality ilk for the first time in 1990.
