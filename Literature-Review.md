@@ -51,19 +51,19 @@ It was seen that the students achieved much more success with the use of educati
 * 	In the commercial sector, people have the opportunity to experiment with objects in the same environment.
 
 ## 2.4 Disadvantages of Augmented Reality
-	* The lack of some features on the devices we will use for our AR application leads to some restrictions. Memory, graphics power, processor facilities, internet facilities, etc. elements must be in sufficient condition in our device.
+* The lack of some features on the devices we will use for our AR application leads to some restrictions. Memory, graphics power, processor facilities, internet facilities, etc. elements must be in sufficient condition in our device.
 * 	AR applications are affected in the environmental conditions so the elements such as light and noise in the environment may adversely affect the AR application.
 * 	Late detection of device responses at time of application, time constraints may prevent the application from running fully efficient.
 * 	Devices with augmented reality applications (HoloLens, Google Glass, etc.) have high financial value.
 
 ## 2.5 Peripherals used for Augmented Reality
-	### 2.5.1 Hardware
+### 2.5.1 Hardware
 For AR, hardware infrastructure and full use of users is very important to fulfill the given task. Alan B. Craig, in his book, Understanding Augmented Reality: Concepts and Applications, has divided the hardware of AG systems into three basic components; sensors, processors, and imagers.
 Components needed for LV environments
  1. Sensors for GPS and camera etc ..
  2. Viewers for tablet or portable screen etc ..
  3. Can be desktop or mobile PC for processors.
-	### 2.5.2 Software
+### 2.5.2 Software
 Augmented reality requires an interface that can hold the virtual and the real environment together, and this interface is often designed and released by software companies themselves. There are many libraries including AR technology. They are divided into open source and commercial. ARToolKit is one of the most widely used and widely used software package library in open source software. ARToolKit, developed by Hirokazu Kato in 1999, Hirokazu Kato washington university HIT Laboratory (The Human Interface Technology), written in C, with support in different languages.
 
 
