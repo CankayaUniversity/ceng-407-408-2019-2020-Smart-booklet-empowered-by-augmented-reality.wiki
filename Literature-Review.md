@@ -127,5 +127,19 @@ link:https://jamanetwork.com/journals/jamasurgery/article-abstract/396410
 [7]https://unak.org.tr/wp-content/uploads/2018/10/abdullah-turan-ebru-gonul-turk-istanbul-bilgi-universitesi.pdf <br>
 [8]https://dergipark.org.tr/en/download/article-file/356286 <br>
 [9]https://www.interaction-design.org/literature/article/augmented-reality-the-past-the-present-and-the-future <br>
+[10]Sielhorst T, Feuerstein M, Navab N (2008) Advanced Medical Displays: A literature review of augmented reality. IEEE/OSA J Disp Technol; Special Issue on Medical Displays 4(4): 451–467. doi: 10.1109/JDT.2008.2001575
+Google Scholar  <br>
+[11]Samset E, Schmalstieg D, Vander SJ, Freudenthal A, Declerck J, Casciaro S, Rideng Ø, Gersak B (2008) Augmented reality in surgical procedures. Proc SPIE Med Imaging 6806(1):68060K_1-12. doi: 10.1117/12.784155 Google Scholar <br>
+[12] Marescaux J, Rubino F, Arenas M, Mutter D, Soler L (2004) Augmented-reality-assisted laparoscopic adrenalectomy. J Am Med Assoc 292(18): 2214–2215. doi: 10.1001/jama.292.18.2214-c CrossRefGoogle Scholar <br>
+[13]Azuma, R., Baillot, Y., Behringer, R., Feiner, S. and MacIntyre, B., Recent advances in augmented reality.
+Computers & Graphics, IEEE, November/December, 21, 6, 34-47 (2001). <br>
+[14] Reitmayr, G. and Schmalstieg, D., A wearable 3D augmented reality workspace. Proc. 5th Inter. Symp. on
+Wearable Computers (ISWC'01) (2001). <br>
+[15] Shelton, B.E. and Hedley, N.R., Using augmented reality for teaching earth-sun relationships to undergraduate
+geography students. Proc. 1st IEEE Inter. Augmented Reality Toolkit Workshop, Darmstadt, Germany (2002). <br>
+[16] Liarokapis, F., Mourkoussis, N., Petridis, P., Rumsey, S., Lister, P.F. and Whiet, M., An interactive augmented
+reality system for engineering education. Proc. 3rd Global Congress on Eng <br>
+[17] Fondazione_Sistema_Toscana (2010) Tuscany+. Last accessed on 21/01/2012 via http://www.turismo.intoscana.it/allthingstuscany/aroundtuscany/tuscany-the-first-augmented-reality-tourism-application/.
+Google Scholar
 
 
