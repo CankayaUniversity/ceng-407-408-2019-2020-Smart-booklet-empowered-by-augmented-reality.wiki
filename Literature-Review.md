@@ -119,13 +119,13 @@ link:https://jamanetwork.com/journals/jamasurgery/article-abstract/396410
 # References
 
 [1] QR Stuff. (n.d.). What’s a QR code? Retrieved Nov. 14, 2010, from http://www.qrstuff.com/ qr_codes.html <br>
-[2] ISO/IEC 18004:2000. Information technology-Automatic  identification and data capture techniques-Bar code Symbology-QR Code, 2000. 
-[3] QR Code standard, GB/T 18284-2000, National standard of the  People’s Republic of China: Quick Response Code (in Chinese),  Issued by China State Bureau of Quality and Technical Supervision, 2000.
-[4] Liao, K. C., & Lee, W. H. (2010). A novel user authentication scheme based on QR-code. Journal of Networks, 5(8), 937-941.
-[5] Coleman, Jason (2011) "QR Codes: What Are They and Why Should You Care?," Kansas Library Association College and University Libraries Section Proceedings: Vol. 1: No. 1. https://doi.org/10.4148/culs.v1i0.1355 
-[6] Walsh A. 2010. QR Codes – using mobile phones to deliver library instruction help at the point of need. Journal of information literacy, 4(1), pp 55-64  http://ojs.lboro.ac.uk/ojs/index.php/JIL/article/view/PRA-V4-I1-2010-4 
-[7]https://unak.org.tr/wp-content/uploads/2018/10/abdullah-turan-ebru-gonul-turk-istanbul-bilgi-universitesi.pdf
-[8]https://dergipark.org.tr/en/download/article-file/356286
-[9]https://www.interaction-design.org/literature/article/augmented-reality-the-past-the-present-and-the-future
+[2] ISO/IEC 18004:2000. Information technology-Automatic  identification and data capture techniques-Bar code Symbology-QR Code, 2000. <br>
+[3] QR Code standard, GB/T 18284-2000, National standard of the  People’s Republic of China: Quick Response Code (in Chinese),  Issued by China State Bureau of Quality and Technical Supervision, 2000. <br>
+[4] Liao, K. C., & Lee, W. H. (2010). A novel user authentication scheme based on QR-code. Journal of Networks, 5(8), 937-941. <br>
+[5] Coleman, Jason (2011) "QR Codes: What Are They and Why Should You Care?," Kansas Library Association College and University Libraries Section Proceedings: Vol. 1: No. 1. https://doi.org/10.4148/culs.v1i0.1355  <br>
+[6] Walsh A. 2010. QR Codes – using mobile phones to deliver library instruction help at the point of need. Journal of information literacy, 4(1), pp 55-64  http://ojs.lboro.ac.uk/ojs/index.php/JIL/article/view/PRA-V4-I1-2010-4 <br>
+[7]https://unak.org.tr/wp-content/uploads/2018/10/abdullah-turan-ebru-gonul-turk-istanbul-bilgi-universitesi.pdf <br>
+[8]https://dergipark.org.tr/en/download/article-file/356286 <br>
+[9]https://www.interaction-design.org/literature/article/augmented-reality-the-past-the-present-and-the-future <br>
 
 
