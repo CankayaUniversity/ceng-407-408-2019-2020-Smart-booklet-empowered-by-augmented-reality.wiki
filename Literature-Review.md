@@ -118,7 +118,7 @@ link:https://jamanetwork.com/journals/jamasurgery/article-abstract/396410
 
 # References
 
-[1] QR Stuff. (n.d.). What’s a QR code? Retrieved Nov. 14, 2010, from http://www.qrstuff.com/ qr_codes.html
+[1] QR Stuff. (n.d.). What’s a QR code? Retrieved Nov. 14, 2010, from http://www.qrstuff.com/ qr_codes.html <br>
 [2] ISO/IEC 18004:2000. Information technology-Automatic  identification and data capture techniques-Bar code Symbology-QR Code, 2000. 
 [3] QR Code standard, GB/T 18284-2000, National standard of the  People’s Republic of China: Quick Response Code (in Chinese),  Issued by China State Bureau of Quality and Technical Supervision, 2000.
 [4] Liao, K. C., & Lee, W. H. (2010). A novel user authentication scheme based on QR-code. Journal of Networks, 5(8), 937-941.
