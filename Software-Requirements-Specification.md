@@ -1,6 +1,6 @@
 # Software Requirements Specification
 
-- [1. Introduction](#markdown-header-Introduction)
+- [1. Introduction](#markdown-header-1-Introduction)
   * [1.1 Purpose of Project](##Purpose-of-Scope)
   * [1.2 Scope of Project](##Scope-of-Project)
   * [1.3 Glossary](#Glossary)
