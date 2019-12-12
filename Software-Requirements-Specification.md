@@ -36,12 +36,72 @@
 
 ## 1.2 Glossary
 
-* User: Any person who use the smart booklet.
-* Qr code: Quick Response code is the trademark for a type of matrix barcode which is a machine-readable optical label that contains information about the item to which it is attached
-* Android: is a mobile operating system based on a modified version of the Linux kernel and other open source software, designed primarily for touchscreen mobile devices such as smartphones and tablets
-* iOS: an operating system used for mobile devices manufactured by Apple Inc.
-* AR :  Augmented reality is an interactive experience of a real-world environment where the objects that reside in the real world are enhanced by computer-generated perceptual information, sometimes across multiple sensory modalities, including visual, auditory, haptic, somatosensory and olfactory.
-* 360° Vr Videos:  360-degree videos, are video recordings where a view in every direction is recorded at the same time, shot using an omnidirectional camera or a collection of cameras.
-* Virtual Tour: A virtual tour is a simulation of an existing location, usually composed of a sequence of videos
-* Qr Scanner:  Qr Scanner display the code and converting it to some useful form
-* SRS: Software Requirement Specification
+* **User:** Any person who use the smart booklet.
+* **Qr code:** Quick Response code is the trademark for a type of matrix barcode which is a machine-readable optical label that contains information about the item to which it is attached
+* **Android:** is a mobile operating system based on a modified version of the Linux kernel and other open source software, designed primarily for touchscreen mobile devices such as smartphones and tablets
+* **iOS:** an operating system used for mobile devices manufactured by Apple Inc.
+* **AR:** Augmented reality is an interactive experience of a real-world environment where the objects that reside in the real world are enhanced by computer-generated perceptual information, sometimes across multiple sensory modalities, including visual, auditory, haptic, somatosensory and olfactory.
+* **360° Vr Videos:** 360-degree videos, are video recordings where a view in every direction is recorded at the same time, shot using an omnidirectional camera or a collection of cameras.
+* **Virtual Tour:** A virtual tour is a simulation of an existing location, usually composed of a sequence of videos
+* **Qr Scanner:**Qr Scanner display the code and converting it to some useful form
+* **SRS:**Software Requirement Specification
+# Overall Description
+## Product Perspective
+## Memory Constraints
+## Operations
+Users will scan the QR codes related to the content of the page with their smart phones. The contents embedded in the code will be displayed on the phone. If the content is a link, s/he can browse the referenced link. If it is a video, s/he can watch, and in the case of 360 videos,  user can give direction as desired. If a map is embedded in the code, s/he can look at the address in detail. With the contents embedded in the code, the user will learn about what is introduced in the catalog thanks to the augmented reality and virtual reality.
+## Adaption Requirements
+Users should have smartphones or tablet with camera working well and access the internet. In Android systems, versions 8 and 9 can automatically scan QR codes without an app. Some older Android versions require an app tos can QR codes. In iOS system, there is no need for any application. The device automatically sees the code without pressing the shutter button. When the camera recognizes the code, a notification appears to open the link in Safari.
+## Product Functions
+In smart booklet, user use two functions : Help or scanning Qr code.
+Help section: Describes how to use the booklet and for what purpose.
+Qr code scanning section:The user scans the Qr code with the smartphone / tablet. Whatever the content introduced on the page, the content that the user will see when the code is scanned will also be relevant. Depending on the content embedded in the code, the user will perform various functions.
+
+Photo: Photos will be displayed in the phone will consist of a series of photos fluently.
+Video: the video on the page can be viewed.
+Map: You will have the most detailed information about the address information.
+360 videos: A detailed, realistic and easily accessible video about the content introduced with Virtual Reality technology is displayed.
+Link: Redirected to website (Mostly used for non-visual or periodically updated topics)
+## Constraints
+There may be constraints because of two things. One because of the user and the other because of the system. First of all, the code needs to be scanned. And if the code cannot be scanned due to a user-generated problem, it cannot perform smart booklet functions. System-related error, the link placed in the code may be removed / corrupted or inaccessible for any reason.
+## Assumptions and Dependencies
+User must have access the internet and smart phone or tablet. And their camera must be in good working order.
+# Requirements Specification
+## External Interface Requirements
+### User Interfaces
+The user interface will be worked on iOs and Android sytsems. We use theme for booklet design.  
+### Hardware Interfaces
+The application works on Android, IOS mobile devices and tablets. No other hardware is required.
+### Software Interfaces
+There are no external software interface requirements. 
+### Communications Interfaces
+User must have browser to connect to website. So s/he need to have internet connection
+## Functional Requirements
+## Performance Requirements
+## Software System Attributes
+### Portability
+* All smartphones and tablets using ios and android operating system can use smart booklet.
+* Internet connection required.
+### Performance
+* Fast internet connection is very important.
+* There may be differences in display time depending on the size of the content.
+### Adaptability
+* The code should be compatible with Android and iOS system as it will open with a browser.
+### Usability
+*  Each page will contain one or more qr codes.
+* The user will scan the code and display the page content with augmented reality technology.
+## Safety Requirements
+There will be no security vulnerability as no personal data is received from users.
+# Planning
+## Team Structure
+We meet with our advisor Dr. Faris Serdar TAŞEL  every week to meet about the Project. Our members are below:
+
+* Beyza Karagöz
+* Deniz Berkay Bıçak 
+* Tuğçe Çoban
+* Edacan Seyrek
+
+## Estimation
+# Conclusion
+The Software Requirement Specification (SRS) document provides a detailed description of the Smart Booklet project, the interfaces of the system, the functions of the product, the functional requirements and the non-functional requirements. In keeping with this document, the development and implementation of the project will be realized more easily.
+# References
