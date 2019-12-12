@@ -6,11 +6,11 @@
 - [Overall Description](#heading-1)
   * [Product Perspective](#sub-heading-1)
   * [Memory Constaints](#sub-sub-heading-1)
-  * [Operations]
-  * [Adaption Requirements]
-  * [Product Functions]
-  * [Constraints]
-  * [Assumptions and Dependencies]
+  * [Operations](#sub-sub-heading-1)
+  * [Adaption Requirements](#sub-sub-heading-1)
+  * [Product Functions](#sub-sub-heading-1)
+  * [Constraints](#sub-sub-heading-1)
+  * [Assumptions and Dependencies](#sub-sub-heading-1)
 - [Requirement Specification](#heading-2)
   * [External Interface Requirements](#sub-heading-2)
     + [User Interfaces](#sub-sub-heading-2)
