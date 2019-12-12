@@ -1,7 +1,7 @@
 # Software Requirements Specification
 
 - [1. Introduction](#Introduction)
-  * [1.1 Purpose of Project](##Purpose-of-Scope)
+  * [Purpose of Project](##Purpose-of-Scope)
   * [1.2 Scope of Project](##Scope-of-Project)
   * [1.3 Glossary](#Glossary)
 - [2. Overall Description](#heading-1)
@@ -33,7 +33,7 @@
 - [6. References](#heading-2)
 # 1.Introduction
 
-## 1.1 Purpose of Project
+## Purpose of Project
 Our goal is to create a catalog using augmented reality technology. In this catalog, we want to provide a detailed content using QR codes. We have a catalog target where visuality comes to the fore and combines with technology. For the time being, we will design the catalog on behalf of the computer engineering department. We want to create a detailed catalog system by taking into consideration the wishes of our teachers and students. In order to present the computer engineering department in a detailed and realistic way, we aim to provide access to various media data such as photos, videos, links by using QR code. Catalog system for any company school etc. can be designed on behalf of. Our primary goal is to make a more useful and understandable design.
 ## 1.2 Scope of Project
 At the beginning of our project, we aimed to make a catalog system with improved visuality. We know that catalogs are an effective method for people. We strive to make this more effective.
