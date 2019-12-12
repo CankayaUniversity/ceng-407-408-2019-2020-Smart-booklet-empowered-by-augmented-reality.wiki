@@ -1,7 +1,8 @@
 # Software Requirements Specification
 
 - [Introduction](#Introduction)
-  * [Purpose and Scope](##Purpose%20and%20Scope)
+  * [Purpose of Project](##Purpose%20and%20Scope)
+  * [Scope of Project](##Purpose%20and%20Scope)
   * [Glossary](#Glossary)
 - [Overall Description](#heading-1)
   * [Product Perspective](#sub-heading-1)
@@ -32,10 +33,12 @@
 - [References](#heading-2)
 # 1.Introduction
 
-## 1.1 Purpose and Scope
-
-## 1.2 Glossary
-
+## 1.1 Purpose of Project
+Our goal is to create a catalog using augmented reality technology. In this catalog, we want to provide a detailed content using QR codes. We have a catalog target where visuality comes to the fore and combines with technology. For the time being, we will design the catalog on behalf of the computer engineering department. We want to create a detailed catalog system by taking into consideration the wishes of our teachers and students. In order to present the computer engineering department in a detailed and realistic way, we aim to provide access to various media data such as photos, videos, links by using QR code. Catalog system for any company school etc. can be designed on behalf of. Our primary goal is to make a more useful and understandable design.
+## 1.2 Scope of Project
+At the beginning of our project, we aimed to make a catalog system with improved visuality. We know that catalogs are an effective method for people. We strive to make this more effective.
+We aim to have sections of the catalog in itself. Each section has its own video, photo, link, 360 degree visuals etc. We aim to separate. Since our project is a computer engineering catalog for the time being, we chose to apply certain surveys to our teachers and students. We will continue to duplicate these options with our advisor. According to their results, the area of each section will be different. Our research shows that this system is not very common in the school catalog system. We wanted to spread it. We will continue to develop the project by combining more ideas and ideas.
+## 1.3 Glossary
 * **User:** Any person who use the smart booklet.
 * **Qr code:** Quick Response code is the trademark for a type of matrix barcode which is a machine-readable optical label that contains information about the item to which it is attached
 * **Android:** is a mobile operating system based on a modified version of the Linux kernel and other open source software, designed primarily for touchscreen mobile devices such as smartphones and tablets
@@ -47,6 +50,9 @@
 * **SRS:**Software Requirement Specification
 # 2. Overall Description
 ## 2.1 Product Perspective
+Smart catalog system is a system that can be used by any company and school. Users can easily access the information they want. He can move around the catalog any way he wants. Using augmented reality, it will reach a much more open catalog visually. The catalog system will be divided into several sections. 360-degree visualization, video and photo maps, etc. to show people the most realistic catalog using QR code. We will offer augmented reality technology.
+### 2.1.1 Development Methodology
+We aim to use the visualizations at the highest level and integrate them with the user. We will develop a smart catalog on the web by taking advantage of the AR.js library. We will prepare a catalog using videos, links, photos. The libraries we use, which will be a system that can be opened on mobile, provide us this opportunity.
 ## 2.2 Memory Constraints
 ## 2.3 Operations
 Users will scan the QR codes related to the content of the page with their smart phones. The contents embedded in the code will be displayed on the phone. If the content is a link, s/he can browse the referenced link. If it is a video, s/he can watch, and in the case of 360 videos,  user can give direction as desired. If a map is embedded in the code, s/he can look at the address in detail. With the contents embedded in the code, the user will learn about what is introduced in the catalog thanks to the augmented reality and virtual reality.
