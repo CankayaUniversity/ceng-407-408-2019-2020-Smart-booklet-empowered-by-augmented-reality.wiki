@@ -1,7 +1,7 @@
 # Software Requirements Specification
 
 - [Introduction](#Introduction)
-  * [Purpose and Scope](#Purpose and Scope)
+  * [Purpose and Scope](#Purpose-and-Scope)
   * [Glossary](#Glossary)
 - [Heading](#heading-1)
   * [Sub-heading](#sub-heading-1)
@@ -10,9 +10,9 @@
   * [Sub-heading](#sub-heading-2)
     + [Sub-sub-heading](#sub-sub-heading-2)
 
-# 1.Introduction
+## 1.Introduction
 
-## 1.1 Purpose and Scope
+### 1.1 Purpose and Scope
 
 ## 1.2 Glossary
 
