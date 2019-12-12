@@ -1,8 +1,8 @@
 # Software Requirements Specification
 
 - [1. Introduction](#Introduction)
-  * [1.1 Purpose of Project](##Purpose%20and%20Scope)
-  * [1.2 Scope of Project](##Purpose%20and%20Scope)
+  * [1.1 Purpose of Project](##Purpose-of-Scope)
+  * [1.2 Scope of Project](##Scope-of-Project)
   * [1.3 Glossary](#Glossary)
 - [2. Overall Description](#heading-1)
   * [2.1 Product Perspective](#sub-heading-1)
