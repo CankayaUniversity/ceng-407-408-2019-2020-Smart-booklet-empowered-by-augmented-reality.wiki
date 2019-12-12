@@ -3,13 +3,33 @@
 - [Introduction](#Introduction)
   * [Purpose and Scope](##Purpose%20and%20Scope)
   * [Glossary](#Glossary)
-- [Heading](#heading-1)
-  * [Sub-heading](#sub-heading-1)
-    + [Sub-sub-heading](#sub-sub-heading-1)
-- [Heading](#heading-2)
-  * [Sub-heading](#sub-heading-2)
-    + [Sub-sub-heading](#sub-sub-heading-2)
-
+- [Overall Description](#heading-1)
+  * [Product Perspective](#sub-heading-1)
+  * [Memory Constaints](#sub-sub-heading-1)
+  * [Operations]
+  * [Adaption Requirements]
+  * [Product Functions]
+  * [Constraints]
+  * [Assumptions and Dependencies]
+- [Requirement Specification](#heading-2)
+  * [External Interface Requirements](#sub-heading-2)
+    + [User Interfaces](#sub-sub-heading-2)
+    + [Hardware Interfaces](#sub-sub-heading-2)
+    + [Software Interfaces](#sub-sub-heading-2)
+    + [Communications Interfaces](#sub-sub-heading-2)
+   * [Funcitonal Requirements](#sub-heading-2)
+   * [Performance Requirements](#sub-heading-2)
+   * [Software System Attributes](#sub-sub-heading-2)
+     + [Portability](#sub-sub-heading-2)
+     + [Performance](#sub-sub-heading-2)
+     + [Adaptability](#sub-sub-heading-2)
+     + [Usability](#sub-sub-heading-2)
+   * [Safety Requirements](#sub-sub-heading-2)
+- [Planning](#heading-2)
+   * [Team Structure](#sub-sub-heading-2)
+   * [Estimation](#sub-sub-heading-2)
+- [Conclusion](#heading-2)
+- [References](#heading-2)
 # 1.Introduction
 
 ## 1.1 Purpose and Scope
