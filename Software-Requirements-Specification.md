@@ -109,6 +109,9 @@ We meet with our advisor Dr. Faris Serdar TAŞEL  every week to meet about the P
 
 ## 4.2 Estimation
 
+![work](https://user-images.githubusercontent.com/48569716/70734146-bc14f000-1d1c-11ea-921e-c7156e401b48.jpg)
+
+
 # 5. Conclusion
 The Software Requirement Specification (SRS) document provides a detailed description of the Smart Booklet project, the interfaces of the system, the functions of the product, the functional requirements and the non-functional requirements. In keeping with this document, the development and implementation of the project will be realized more easily.
 # 6. References
