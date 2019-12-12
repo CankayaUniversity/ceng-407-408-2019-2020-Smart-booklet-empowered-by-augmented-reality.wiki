@@ -68,9 +68,9 @@ Video: the video on the page can be viewed.
 Map: You will have the most detailed information about the address information.
 360 videos: A detailed, realistic and easily accessible video about the content introduced with Virtual Reality technology is displayed.
 Link: Redirected to website (Mostly used for non-visual or periodically updated topics)
-## Constraints
+## 2.6 Constraints
 There may be constraints because of two things. One because of the user and the other because of the system. First of all, the code needs to be scanned. And if the code cannot be scanned due to a user-generated problem, it cannot perform smart booklet functions. System-related error, the link placed in the code may be removed / corrupted or inaccessible for any reason.
-## 2.6 Assumptions and Dependencies
+## 2.7 Assumptions and Dependencies
 User must have access the internet and smart phone or tablet. And their camera must be in good working order.
 # 3. Requirements Specification
 ## 3.1 External Interface Requirements
