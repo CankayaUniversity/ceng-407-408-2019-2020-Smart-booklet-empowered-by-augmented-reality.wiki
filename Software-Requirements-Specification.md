@@ -19,6 +19,9 @@
     + [3.1.3 Software Interfaces](#sub-sub-heading-2)
     + [3.1.4 Communications Interfaces](#sub-sub-heading-2)
    * [3.2 Funcitonal Requirements](#sub-heading-2)
+    + [3.2.1 UML Diagram](#sub-sub-heading-2)
+    + [3.2.2 User Use Case Diagram](#sub-sub-heading-2)
+    + [3.2.3 Smart Booklet Use Case Diagram](#sub-sub-heading-2)
    * [3.3 Performance Requirements](#sub-heading-2)
    * [3.4 Software System Attributes](#sub-sub-heading-2)
      + [3.4.1 Portability](#sub-sub-heading-2)
@@ -83,6 +86,33 @@ There are no external software interface requirements.
 ### 3.1.4 Communications Interfaces
 User must have browser to connect to website. So s/he need to have internet connection
 ## 3.2 Functional Requirements
+### 3.2.1 UMLDiagram:
+### Initial Step-By-Step Description:
+1. Open smart booklet.
+2. Swipe the QR code to access the content on the number you opened.
+3. If you encounter an error, try swiping again.
+4. According to the content of the code you read will reach our model.
+5. You can read other QR codes if you have any other information you want to reach.
+6. Once you have all the information you want, you can turn off the system from your smartphone.
+
+### 3.2.2 User Use Case Diagram:
+### Initial Step-By-Step Description:
+1. Make sure your smartphone or tablet has internet access without the camera malfunctioning.
+2. Point your phone / tablet to the screen to read the code.
+3. Set the entire QR code to fit your screen.
+4. If you haven't been able to successfully read the code from your phone / tablet, you can try reading another code.
+5. You can sign out after reaching all the content you want.
+### Brief Description:
+The main purpose of the smart booklet is to introduce Cankaya University Computer Engineering by reading QR codes with media content such as photos, videos, links, maps and 360 videos that we provide with augmented reality.
+
+### 3.2.3 Smart Booklet Use Case Diagram:
+### Brief Description:
+After starting to use the Smart Booklet, the user is given 3 options:
+1.Scan Qr code
+2.View help
+3.Quit
+First, you can review our catalog according to the information you want to reach. You can then scan our desired QR code to access our media with augmented reality inside. These media, photos, videos, links, maps, etc. is presented to you. If an error occurs in the QR code you have read, first make sure that your device is connected to the Internet, that the camera is working well and that you have read the QR code to fit the entire screen. If you are still unable to access content, you can try scanning another QR code. You can reach the information of how you can read QR code in our Help section. After you reach the information you want, you can log out of the system.
+
 ## 3.3 Performance Requirements
 ## 3.4 Software System Attributes
 ### 3.4.1 Portability
