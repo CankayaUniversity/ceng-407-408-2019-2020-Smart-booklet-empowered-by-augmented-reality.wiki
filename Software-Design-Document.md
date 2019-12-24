@@ -36,7 +36,9 @@
 
 **Summary:** Cover page of the smart booklet.  
 **Actor:** User  
-**Precondition:** None.   
+**Precondition:** None
+**Exception:** None  
+**Post Conditions:** None     
 **Priority:** Low   
 
 **2.About Cankaya University**
@@ -61,7 +63,10 @@
 
 **Summary:** The page consist with general information about computer engineering. The user can access the video about  branches of computer engineering on this page by reading his/her phone's camera.  
 **Actor:** User  
-**Precondition:** The smartphones/tablets and internet access.  
+**Precondition:** The smartphones/tablets and internet access.
+**Exception:** The Internet connection may be lost or the AR may be a problem.  
+**Post Conditions:** None  
+**Priority:** High      
 
 **4.Laboratory**
 
@@ -70,6 +75,9 @@
 **Summary:** User can view labs in school in video.  
 **Actor:** User  
 **Precondition:** The smartphones/tablets and internet access.  
+**Exception:** The Internet connection may be lost or the AR may be a problem.  
+**Post Conditions:** None  
+**Priority:** High  
 
 **5.Why Cankaya University Computer Engineering?**
 
@@ -77,7 +85,10 @@
 
 **Summary:** The answer to the question Why choose Çankaya University Computer Engineering is found in the video after reading the picture on the page.  
 **Actor:** User  
-**Precondition:** The smartphones/tablets and internet access.  
+**Precondition:** The smartphones/tablets and internet access.
+**Exception:** The Internet connection may be lost or the AR may be a problem.  
+**Post Conditions:** None  
+**Priority:** High    
 
 **6.Undergraduate Program**
 
@@ -89,7 +100,8 @@
 **Basic Sequence:**
 1. User must have smartphones/tablets and uninterrupted internet access.
 2. The user should read the QR code on the page to fit the screen exactly on the phone.
-3. After reading, the content embedded in the code can access the title of the current page.    
+3. After reading, the content embedded in the code can access the title of the current page.  
+  
 **Exception:** The Internet connection may be lost,code may not fit properly into camera or the links may be broken.  
 **Post Conditions:** None  
 **Priority:** High  
@@ -100,7 +112,10 @@
 
 **Summary:** After the Qr code is read properly, detailed information about the academic staff will be available.  
 **Actor:** User  
-**Precondition:** The smartphones/tablets and internet access.  
+**Precondition:** The smartphones/tablets and internet access.
+**Exception:** The Internet connection may be lost,code may not fit properly into camera or the links may be broken.  
+**Post Conditions:** None  
+**Priority:** High  
 
 **8.Contact Information**
 
@@ -108,14 +123,20 @@
 
 **Summary:** Contact and address information are available on both campuses of the school. There are 2 QR codes on this page. In one of them detailed map information can be accessed and in the other one can be e-mailed directly.  
 **Actor:** User  
-**Precondition:** The smartphones/tablets and internet access.  
+**Precondition:** The smartphones/tablets and internet access.
+**Exception:** The Internet connection may be lost,code may not fit properly into camera or the links may be broken.  
+**Post Conditions:** None  
+**Priority:** High   
 
 **9.Back Cover**
 
 ![arka](https://user-images.githubusercontent.com/48569716/71413446-446f8b00-2663-11ea-8476-9f17c173694b.jpg)
 
-**Summary:** Back cover of the smart booklet.  
+**Summary:** Back cover page of the smart booklet.  
 **Actor:** User  
-**Precondition:** None.  
+**Precondition:** None. 
+**Exception:** None
+**Post Conditions:** None  
+**Priority:** Low 
 
 # 4. References
