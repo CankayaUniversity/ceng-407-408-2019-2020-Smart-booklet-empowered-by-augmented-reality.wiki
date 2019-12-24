@@ -119,7 +119,8 @@
 
 **8.Contact Information**
 
-![harita](https://user-images.githubusercontent.com/48569716/71413400-125e2900-2663-11ea-8081-19946a435887.jpg)
+![harita](https://user-images.githubusercontent.com/48569716/71418827-aa690c00-267d-11ea-8f09-f03f0a57f857.jpg)
+
 
 **Summary:** Contact and address information are available on both campuses of the school. There are 2 QR codes on this page. In one of them detailed map information can be accessed and in the other one can be e-mailed directly.  
 **Actor:** User  
