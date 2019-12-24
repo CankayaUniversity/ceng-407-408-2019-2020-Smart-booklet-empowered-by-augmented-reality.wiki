@@ -89,7 +89,7 @@
 **Basic Sequence:**
 1. User must have smartphones/tablets and uninterrupted internet access.
 2. The user should read the QR code on the page to fit the screen exactly on the phone.
-3. After reading, the content embedded in the code can access the title of the current page.  
+3. After reading, the content embedded in the code can access the title of the current page.    
 **Exception:** The Internet connection may be lost,code may not fit properly into camera or the links may be broken.  
 **Post Conditions:** None  
 **Priority:** High  
