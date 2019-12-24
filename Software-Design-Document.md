@@ -30,4 +30,62 @@
 ### 3.1.3 User Function Design
 ## 3.2 User Interface
 
+**1.Cover page of the Smart Booklet**
+
+<img width="572" alt="kapak" src="https://user-images.githubusercontent.com/48569716/71412782-3ff5a300-2660-11ea-9f17-9a732baaa3c8.png">
+
+**2.About Cankaya University**
+
+<img width="887" alt="hakkında" src="https://user-images.githubusercontent.com/48569716/71412896-b85c6400-2660-11ea-976d-18385fede9e2.png">
+
+* **Summary:** The page consist with general information about the school. The user can access the video on this page by reading his/her phone's camera. 
+* **Actor:** User
+* **Precondition:** The smartphones/tablets and internet access.
+* **Basic Sequence:**
+1. User must have smartphones/tablets and uninterrupted internet access.
+2. User should point the phone in a low and parallel way to the picture.
+3. If the application works correctly, the user will be able to view the video properly.
+**Exception:** The Internet connection may be lost or the AR may be a problem.
+**Post Conditions:** None
+**Priority:** High
+
+**3.Computer Engineering**
+
+<img width="881" alt="bil" src="https://user-images.githubusercontent.com/48569716/71412927-f0fc3d80-2660-11ea-9f06-fdb447d24bb5.png">
+
+**4.Laboratory**
+
+<img width="881" alt="lab" src="https://user-images.githubusercontent.com/48569716/71412989-3c165080-2661-11ea-9ec7-00802b7f0f3c.png">
+
+**5.Why Cankaya University Computer Engineering?**
+
+<img width="886" alt="why" src="https://user-images.githubusercontent.com/48569716/71413029-7122a300-2661-11ea-897e-74307bc07a22.png">
+
+**6.Undergraduate Program**
+
+<img width="878" alt="lisans" src="https://user-images.githubusercontent.com/48569716/71413260-67e60600-2662-11ea-9ae3-128054c4ae04.png">
+
+* **Summary:** Page contains information about the undergraduate program. Read the QR code on the page so that it fits perfectly on the screen. Thanks to the code you have read, you can find detailed information on the page from the link embedded in the code.
+* **Actor:** User
+* **Precondition:** The smartphones/tablets and internet access.
+* **Basic Sequence:**
+1. User must have smartphones/tablets and uninterrupted internet access.
+2. The user should read the QR code on the page to fit the screen exactly on the phone.
+3. After reading, the content embedded in the code can access the title of the current page.
+**Exception:** The Internet connection may be lost,code may not fit properly into camera or the links may be broken.
+**Post Conditions:** None
+**Priority:** High
+
+**7. Academic Stuff**
+
+<img width="881" alt="ak" src="https://user-images.githubusercontent.com/48569716/71413299-8cda7900-2662-11ea-8855-d95afadc79eb.png">
+
+**8.Contact Information**
+
+![harita](https://user-images.githubusercontent.com/48569716/71413400-125e2900-2663-11ea-8081-19946a435887.jpg)
+
+**9.Back Cover**
+
+![arka](https://user-images.githubusercontent.com/48569716/71413446-446f8b00-2663-11ea-8476-9f17c173694b.jpg)
+
 # 4. References
