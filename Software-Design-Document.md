@@ -49,6 +49,7 @@ Today, most people are searching their catalogs in their free time or something 
 **Back Cover:** Back cover page of the smart booklet.
 ### 3.1.2 Database Design
 ### 3.1.3 User Function Design
+The User Function Describes the possible functions of the registered user. There are certain subsystems that allow users to access the content they want to login from the page cover. They can reach certain sub-sections such as getting information about the university and getting information about computer engineering. It is possible to read QR codes and access content such as video. Can be formatted according to requests.
 ## 3.2 User Interface
 
 **1.Cover page of the Smart Booklet**
