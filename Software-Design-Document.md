@@ -3,6 +3,7 @@
 ## 1.1 Purpose
 Our goal is to create a catalog using augmented reality technology. Designing a different intelligent catalog system using QR codes in our catalogs. We want to create a new catalog system. We are currently designing this for the computer engineering department only. It will be a catalog rich in content and accessible to the desired information. In order to present the computer engineering department in a detailed and realistic way, we aim to provide access to various media data such as photos, 3D, videos, links using the QR code. The catalog will be presented to the user in the most realistic way. Our primary goal is to make a more useful and understandable design.
 ## 1.2 Scope
+We wanted to use a more powerful visual in our project. Catalogs are one of the most effective methods for people. We want to make it more effective. QR codes in the catalogs with the help of video, 3D, links, etc. We wanted to design a visualized catalog. Nowadays such catalogs are widely used, but we have seen that it is not very common for schools and develop intelligent catalog system on behalf of the school.
 ## 1.3 Glossary
 * **User:** Any person who use the smart booklet.
 * **Qr code:** Quick Response code is the trademark for a type of matrix barcode which is a machine-readable optical label that contains information about the item to which it is attached
