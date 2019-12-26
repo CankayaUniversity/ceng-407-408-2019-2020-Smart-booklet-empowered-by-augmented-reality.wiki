@@ -1,6 +1,7 @@
 # Software Design Document
 # 1. Introduction
 ## 1.1 Purpose
+Our goal is to create a catalog using augmented reality technology. In this catalog, we want to provide a detailed content using QR codes. We have a catalog target where visuality comes to the fore and combines with technology. For the time being, we will design the catalog on behalf of the computer engineering department. We want to create a detailed catalog system by taking into consideration the wishes of our teachers and students. In order to present the computer engineering department in a detailed and realistic way, we aim to provide access to various media data such as photos, videos, links by using QR code.When the user points the camera of the phone as well as the Qr code to the picture in the catalog, the video will be played on the phone. The video will be displayed to the user in the most realistic way.Catalog system for any company school etc. can be designed on behalf of. Our primary goal is to make a more useful and understandable design.
 ## 1.2 Scope
 ## 1.3 Glossary
 * **User:** Any person who use the smart booklet.
