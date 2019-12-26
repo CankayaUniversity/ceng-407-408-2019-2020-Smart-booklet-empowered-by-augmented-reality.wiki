@@ -16,6 +16,7 @@ We wanted to use a more powerful visual in our project. Catalogs are one of the 
 * **SDD:** Software Design Document
 ## 1.4 Overview of Document
 ## 1.5 Motivation
+An exciting team that loves to develop. We think that augmented reality will add a lot to the future. Since we love to design, we wanted to combine our talents in this project. We aimed to improve ourselves with this project. We're happy with what came out. Our greatest motivation is that the result will make us happy.
 
 # 2. Design Overview
 ## 2.1 Description of Problem
