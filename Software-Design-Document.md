@@ -20,6 +20,7 @@ An exciting team that loves to develop. We think that augmented reality will add
 
 # 2. Design Overview
 ## 2.1 Description of Problem
+Today, most people are searching their catalogs in their free time or something they want, but they may be beyond their guess, because they can't really see it. Because of this problem, they did not use the catalog system very much. According to research on humans, they often use the catalog system to pass the time. We want to break this perception. So we want to get QR codes and photos, 3D images, the presentation we want.
 ## 2.2 Architecture Design
 ### 2.2.1 Simulation Design Approach
 ### 2.2.1.1 Sequence Diagram
