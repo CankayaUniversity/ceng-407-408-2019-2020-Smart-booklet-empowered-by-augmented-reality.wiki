@@ -30,6 +30,23 @@ Today, most people are searching their catalogs in their free time or something 
 # 3. Use Case Realization
 ## 3.1 Smart Booklet with AR System
 ### 3.1.1 UI Design
+**Cover page of the smart booklet:** A cover page that the user sees under any circumstances to access the catalog.
+
+**About Cankaya University:** This page provides general information about the school. You can access the video content on this page using the QR code. In order to use the page without error, you must have internet access and smart device.
+
+**Computer Engineering:** A general introduction to computer engineering. The user reads the QR using his smart device. Then you can access the video about the branches of computer engineering. To use the page without error, you must have internet access and smart device.
+
+**Laboratory:** Users can see laboratories at school. In order to use the page without error, you must have internet access and smart device.
+
+**Why Cankaya University Computer Engineering?** : When you read the QR code on the page, there is the answer to the question of choosing Cankaya University Computer Engineering. A short video is being played. Internet access and smart device must be used to use the page without errors
+
+**Undergraduate Program:** This section contains content about undergraduate programs. We can read the QR code from the screen and then access the link. In order to use the page without error, you must have internet access and smart device.
+
+**Academic Stuff:** After reading the QR code, information about academic staff is available. In order to use the page without error, you must have internet access and smart device.
+
+**Contact Information :** Contact information is available for each campus of our school. There are 2 QR codes. You can reach the map, e-mail information with contact information. In order to use the page without error, you must have internet access and smart device.
+
+**Back Cover:** Back cover page of the smart booklet.
 ### 3.1.2 Database Design
 ### 3.1.3 User Function Design
 ## 3.2 User Interface
