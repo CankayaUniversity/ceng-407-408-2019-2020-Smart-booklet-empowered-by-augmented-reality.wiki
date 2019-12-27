@@ -11,7 +11,6 @@ Deniz Berkay BIÇAK 201611403
 
 Advisor: Öğr. Gör. Dr. Faris Serdar TAŞEL
 
-Co-Advisor: Öğr. Gör. Dr. Faris Serdar TAŞEL
 
 ##  Project Description
 
