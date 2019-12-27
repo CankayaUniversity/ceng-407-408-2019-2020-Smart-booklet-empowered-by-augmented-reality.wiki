@@ -15,6 +15,7 @@ We wanted to use a more powerful visual in our project. Catalogs are one of the 
 * **Qr Scanner:** Qr Scanner display the code and converting it to some useful form
 * **SDD:** Software Design Document
 ## 1.4 Overview of Document
+This documentation contains software design information for the Smart Booklet Empowerted by AR. These details were determined by sequence diagram, activity diagram and class diagram. The design which is designed for the catalog is included in this catalog with all its pages.
 ## 1.5 Motivation
 An exciting team that loves to develop. We think that augmented reality will add a lot to the future. Since we love to design, we wanted to combine our talents in this project. We aimed to improve ourselves with this project. We're happy with what came out. Our greatest motivation is that the result will make us happy.
 
