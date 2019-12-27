@@ -26,6 +26,7 @@ Today, most people are searching their catalogs in their free time or something 
 ### 2.2.1 Simulation Design Approach
 ### 2.2.1.1 Sequence Diagram
 ### 2.2.1.2 Activity Diagram
+![ilkk](https://user-images.githubusercontent.com/48569716/71411256-a1664380-2659-11ea-8527-ac4816ae9de5.png)
 ### 2.2.1.3 Class Diagram
 ## 2.3 Recommender System
 # 3. Use Case Realization
