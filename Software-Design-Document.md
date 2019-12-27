@@ -10,7 +10,7 @@ We wanted to use a more powerful visual in our project. Catalogs are one of the 
 * **Android**: It is a mobile operating system based on a modified version of the Linux kernel and other open source software, designed primarily for touchscreen mobile devices such as smartphones and tablets.
 * **iOS:** An operating system used for mobile devices manufactured by Apple Inc.
 * **AR:** Augmented reality is an interactive experience of a real-world environment where the objects that reside in the real world are enhanced by computer-generated perceptual information, sometimes across multiple sensory modalities, including visual, auditory, haptic, somatosensory and olfactory.
-* ** Activity Diagram:** Activity diagram is defined as a UML diagram that focuses on the execution and flow of the behavior of a system instead of implementation.
+* **Activity Diagram:** Activity diagram is defined as a UML diagram that focuses on the execution and flow of the behavior of a system instead of implementation.
 * **Sequence Diagram:** A sequence diagram shows object interactions arranged in time sequence.
 * **Class Diagram:** A class diagram in the Unified Modeling Language (UML) is a type of static structure diagram that describes the structure of a system by showing the system's classes, their attributes, operations (or methods), and the relationships among objects.
 * **Qr Scanner:** Qr Scanner display the code and converting it to some useful form
