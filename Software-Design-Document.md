@@ -17,7 +17,7 @@ We wanted to use a more powerful visual in our project. Catalogs are one of the 
 ## 1.4 Overview of Document
 This documentation contains software design information for the Smart Booklet Empowerted by AR. These details were determined by sequence diagram, activity diagram and class diagram. The design which is designed for the catalog is included in this catalog with all its pages.
 ## 1.5 Motivation
-An exciting team that loves to develop. We think that augmented reality will add a lot to the future. Since we love to design, we wanted to combine our talents in this project. We aimed to improve ourselves with this project. We're happy with what came out. Our greatest motivation is that the result will make us happy.
+An exciting team that loves to develop. We think that augmented reality will add a lot to the future. Since we love to design, we wanted to combine our talents in this project. We aimed to improve ourselves with this project.In our project, we aimed to provide users with the most realistic content. With the smart booklet, people will be able to access the content in the catalog in a realistic manner not only by reading and passing a page, but also by means of their phones and software. For the time being, we present the computer engineering department of our school with all aspects (academic staff, laboratories, undergraduate program, etc.). However, we aim to implement this project in other areas in the future. We implement augmented reality and QR code technology in the project. Our project which will be used in smart phones and tablets will be able to work on operating systems such as Android and iOS.
 
 # 2. Design Overview
 ## 2.1 Description of Problem
