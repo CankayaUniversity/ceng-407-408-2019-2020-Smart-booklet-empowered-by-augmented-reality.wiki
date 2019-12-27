@@ -6,11 +6,11 @@ Our goal is to create a catalog using augmented reality technology. Designing a 
 We wanted to use a more powerful visual in our project. Catalogs are one of the most effective methods for people. We want to make it more effective. QR codes in the catalogs with the help of video, 3D, links, etc. We wanted to design a visualized catalog. Nowadays such catalogs are widely used, but we have seen that it is not very common for schools and develop intelligent catalog system on behalf of the school.
 ## 1.3 Glossary
 * **User:** Any person who use the smart booklet.
-* **Qr code:** Quick Response code is the trademark for a type of matrix barcode which is a machine-readable optical label that contains information about the item to which it is attached
-* **Android**: is a mobile operating system based on a modified version of the Linux kernel and other open source software, designed primarily for touchscreen mobile devices such as smartphones and tablets
-* **iOS:** an operating system used for mobile devices manufactured by Apple Inc.
+* **QR Code:** Quick Response code is the trademark for a type of matrix barcode which is a machine-readable optical label that contains information about the item to which it is attached
+* **Android**: It is a mobile operating system based on a modified version of the Linux kernel and other open source software, designed primarily for touchscreen mobile devices such as smartphones and tablets.
+* **iOS:** An operating system used for mobile devices manufactured by Apple Inc.
 * **AR:** Augmented reality is an interactive experience of a real-world environment where the objects that reside in the real world are enhanced by computer-generated perceptual information, sometimes across multiple sensory modalities, including visual, auditory, haptic, somatosensory and olfactory.
-*** Activity Diagram:** Activity diagram is defined as a UML diagram that focuses on the execution and flow of the behavior of a system instead of implementation.
+* ** Activity Diagram:** Activity diagram is defined as a UML diagram that focuses on the execution and flow of the behavior of a system instead of implementation.
 * **Sequence Diagram:** A sequence diagram shows object interactions arranged in time sequence.
 * **Class Diagram:** A class diagram in the Unified Modeling Language (UML) is a type of static structure diagram that describes the structure of a system by showing the system's classes, their attributes, operations (or methods), and the relationships among objects.
 * **Qr Scanner:** Qr Scanner display the code and converting it to some useful form
