@@ -10,8 +10,9 @@ We wanted to use a more powerful visual in our project. Catalogs are one of the 
 * **Android**: is a mobile operating system based on a modified version of the Linux kernel and other open source software, designed primarily for touchscreen mobile devices such as smartphones and tablets
 * **iOS:** an operating system used for mobile devices manufactured by Apple Inc.
 * **AR:** Augmented reality is an interactive experience of a real-world environment where the objects that reside in the real world are enhanced by computer-generated perceptual information, sometimes across multiple sensory modalities, including visual, auditory, haptic, somatosensory and olfactory.
-* **360° Vr Videos:** 360-degree videos, are video recordings where a view in every direction is recorded at the same time, shot using an omnidirectional camera or a collection of cameras.
-* **Virtual Tour:** A virtual tour is a simulation of an existing location, usually composed of a sequence of videos
+*** Activity Diagram:** Activity diagram is defined as a UML diagram that focuses on the execution and flow of the behavior of a system instead of implementation.
+* **Sequence Diagram:** A sequence diagram shows object interactions arranged in time sequence.
+* **Class Diagram:** A class diagram in the Unified Modeling Language (UML) is a type of static structure diagram that describes the structure of a system by showing the system's classes, their attributes, operations (or methods), and the relationships among objects.
 * **Qr Scanner:** Qr Scanner display the code and converting it to some useful form
 * **SDD:** Software Design Document
 ## 1.4 Overview of Document
