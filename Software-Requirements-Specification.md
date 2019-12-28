@@ -87,18 +87,8 @@ There are no external software interface requirements.
 ### 3.1.4 Communications Interfaces
 User must have browser to connect to website. So s/he need to have internet connection
 ## 3.2 Functional Requirements
-### 3.2.1 UMLDiagram
-![ilkk](https://user-images.githubusercontent.com/48569716/71411256-a1664380-2659-11ea-8527-ac4816ae9de5.png)
 
-### Initial Step-By-Step Description:
-1. Open smart booklet.
-2. Scan the QR code to access the content on the number you opened.
-3. If you encounter an error, try scanning again.
-4. According to the content of the code you read will reach our model.
-5. You can read other QR codes if you have any other information you want to reach.
-6. Once you have all the information you want, you can turn off the system from your smartphone.
-
-### 3.2.2 User Use Case Diagram
+### 3.2.1 User Use Case Diagram
 <img width="280" alt="iki" src="https://user-images.githubusercontent.com/48569716/71411332-e25e5800-2659-11ea-97ac-d63ce4c6da69.png">
 
 ### Initial Step-By-Step Description:
@@ -114,7 +104,7 @@ User must have browser to connect to website. So s/he need to have internet conn
 ### Brief Description:
 The main purpose of the smart booklet is to introduce Cankaya University Computer Engineering by reading QR codes or image with augmented reality with media content such as photos, videos, links, maps and 360 videos that we provide with augmented reality.
 
-### 3.2.3 Smart Booklet Use Case Diagram
+### 3.2.2 Smart Booklet Use Case Diagram
 ![sonn](https://user-images.githubusercontent.com/48569716/71411347-f0ac7400-2659-11ea-8533-2e33caa935e7.png)
 
 
