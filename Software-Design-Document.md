@@ -28,6 +28,15 @@ Today, most people are searching their catalogs in their free time or something 
 ### 2.2.1.1 Sequence Diagram
 ### 2.2.1.2 Activity Diagram
 ![ilkk](https://user-images.githubusercontent.com/48569716/71411256-a1664380-2659-11ea-8527-ac4816ae9de5.png)
+
+### Initial Step-By-Step Description:
+1. Open smart booklet.
+2. Scan the QR code to access the content on the number you opened.
+3. If you encounter an error, try scanning again.
+4. According to the content of the code you read will reach our model.
+5. You can read other QR codes if you have any other information you want to reach.
+6. Once you have all the information you want, you can turn off the system from your smartphone.
+
 ### 2.2.1.3 Class Diagram
 
 # 3. Use Case Realization
