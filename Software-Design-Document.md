@@ -26,7 +26,8 @@ Today, most people are searching their catalogs in their free time or something 
 ## 2.2 Architecture Design
 ### 2.2.1 Simulation Design Approach
 ### 2.2.1.1 Sequence Diagram
-![sequence](https://user-images.githubusercontent.com/48842170/72202843-27b1c080-3475-11ea-879f-dfa62dd0417e.png)
+![sequence](https://user-images.githubusercontent.com/48842170/72202948-65631900-3476-11ea-8ca4-01eb97697698.png)
+
 First, the user turns on the camera. reads the QR code on the page or the camera according to the instruction on the page. The information given to the code or picture is received and shown to the user. 
 ### 2.2.1.2 Activity Diagram
 ![ilkk](https://user-images.githubusercontent.com/48569716/71411256-a1664380-2659-11ea-8527-ac4816ae9de5.png)
@@ -34,13 +35,16 @@ First, the user turns on the camera. reads the QR code on the page or the camera
 The acitivity diagram shows how the application works. After opening the smart booklet, the user scans the QR code or image on the page to the camera of the phone. Retrieves content if successful. If not, it may try to scan another code or image. The application is terminated if it does not want to display any other content.   
 
 ### 2.2.1.3 Class Diagram
-![class](https://user-images.githubusercontent.com/48842170/72202892-c4745e00-3475-11ea-8d33-3ca3ef52734b.png)
+
+![class](https://user-images.githubusercontent.com/48842170/72202955-7449cb80-3476-11ea-9c46-cad2a33b993f.png)
 
 The class diagram shows the connection between the components. We can understand what 
 is going on in the content, how to get to the activity section as shown in this diagram
 
 ### 2.2.1.4 Application Architecture
-![app](https://user-images.githubusercontent.com/48842170/72202914-01d8eb80-3476-11ea-98e6-ae2e10609574.png)
+
+![app](https://user-images.githubusercontent.com/48842170/72202959-8b88b900-3476-11ea-82e8-61cf2b39c6e0.png)
+
 The architecture of our application is specified in general.
 
 # 3. Use Case Realization
