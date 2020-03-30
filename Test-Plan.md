@@ -1,1 +1,1 @@
-`![]([url=https://hizliresim.com/hTjJO9][img]https://i.hizliresim.com/hTjJO9.png[/img][/url])`
+.
