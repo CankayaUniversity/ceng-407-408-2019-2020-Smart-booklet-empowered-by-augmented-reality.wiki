@@ -1,1 +1,1 @@
-.
+https://i.hizliresim.com/kW01Vp.png
